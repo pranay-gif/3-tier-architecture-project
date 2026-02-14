@@ -1,0 +1,16 @@
+{
+  "[terraform]": {
+    "editor.defaultFormatter": "hashicorp.terraform"
+  },
+  "[terraform-vars]": {
+    "editor.defaultFormatter": "hashicorp.terraform"
+  },
+  "[hcl]": {
+    "editor.defaultFormatter": "hashicorp.terraform"
+  },
+  "editor.formatOnSave": true,
+  "prettier.disableLanguages": [
+    "terraform",
+    "hcl"
+  ]
+}

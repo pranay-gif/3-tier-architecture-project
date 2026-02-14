@@ -5,7 +5,7 @@ function App() {
 	const [form, setForm] = useState({ name: '', email: '' });
 	const [users, setUsers] = useState([]);
 
-	const API = 'http://localhost:5000';
+	const API = '/api';
 
 	const handleChange = (e) => {
 		setForm({ ...form, [e.target.name]: e.target.value });
